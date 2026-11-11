@@ -278,7 +278,7 @@ Verify the default language, all five selections, persistence after navigation, 
 
 **Final deployed language verification:** Pending.
 
-<img width="1328" height="840" alt="image" src="https://github.com/user-attachments/assets/28e57f5a-7af0-4167-bc4e-f8df7a50ed6c" />
+<img width="677" height="507" alt="image" src="https://github.com/user-attachments/assets/6f9032f2-cd1e-4f1c-a55e-f0f624c35498" />
 
 <img width="1328" height="834" alt="image" src="https://github.com/user-attachments/assets/5ba70ada-f975-44e6-a606-7f4518fdc1dc" />
 
