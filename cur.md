@@ -225,19 +225,19 @@ Usability findings must be tracked in GitHub with an owner, correction, verifica
 
 **Issue / PR references and final GCP verification:** Pending.
 
-"<img width="685" height="626" alt="image" src="https://github.com/user-attachments/assets/da276705-aadf-4773-acdd-243175a0f206" />
+<img width="685" height="626" alt="image" src="https://github.com/user-attachments/assets/da276705-aadf-4773-acdd-243175a0f206" />
 
-<img width="700" alt="Registration form after a validation error" src="screenshots/register-validation.png" />
+<img width="1412" height="845" alt="image" src="https://github.com/user-attachments/assets/6ef84312-434d-4b74-9664-77beb7faaedd" />
 
-<img width="700" alt="Login" src="screenshots/login.png" />
+<img width="769" height="499" alt="image" src="https://github.com/user-attachments/assets/766a8720-e7d0-4f8a-bb3f-b41fefc114f9" />
 
-<img width="700" alt="Customer home" src="screenshots/customer-home.png" />
+<img width="582" height="620" alt="image" src="https://github.com/user-attachments/assets/a25967bc-b43d-4a3c-a894-9cabfbe8d727" />
 
-<img width="700" alt="Catalog" src="screenshots/catalog.png" />
+<img width="1344" height="835" alt="image" src="https://github.com/user-attachments/assets/3bff024a-3928-4909-bd33-78cca8aebbac" />
 
-<img width="700" alt="Language menu" src="screenshots/language-menu.png" />
+<img width="674" height="491" alt="image" src="https://github.com/user-attachments/assets/73e51482-22a5-4c4a-82ab-715e87cfa053" />
 
-<img width="390" alt="Home on a phone-sized screen" src="screenshots/home-mobile.png" />
+<img width="190" height="593" alt="image" src="https://github.com/user-attachments/assets/605ce891-78b8-4eeb-ba6a-a433a5ab41b2" />
 
 ## 6. Internationalization
 
