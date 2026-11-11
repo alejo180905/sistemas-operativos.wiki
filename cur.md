@@ -278,19 +278,19 @@ Verify the default language, all five selections, persistence after navigation, 
 
 **Final deployed language verification:** Pending.
 
-<img width="700" alt="Home in Spanish" src="screenshots/home-es.png" />
+<img width="1328" height="840" alt="image" src="https://github.com/user-attachments/assets/28e57f5a-7af0-4167-bc4e-f8df7a50ed6c" />
 
-<img width="700" alt="Home in English" src="screenshots/home-en.png" />
+<img width="1328" height="834" alt="image" src="https://github.com/user-attachments/assets/5ba70ada-f975-44e6-a606-7f4518fdc1dc" />
 
-<img width="700" alt="Home in French" src="screenshots/home-fr.png" />
+<img width="1352" height="843" alt="image" src="https://github.com/user-attachments/assets/7a3a68e3-0b27-4d5c-8125-205859e1583c" />
 
-<img width="700" alt="Home in Italian" src="screenshots/home-it.png" />
+<img width="1322" height="841" alt="image" src="https://github.com/user-attachments/assets/7730f4c1-5ccb-453a-a0f8-458f2eddb010" />
 
-<img width="700" alt="Home in Portuguese" src="screenshots/home-pt.png" />
+<img width="1348" height="847" alt="image" src="https://github.com/user-attachments/assets/d2abd935-bf45-4059-a291-b4ba6b96b05a" />
 
-<img width="700" alt="Home in German" src="screenshots/home-de.png" />
+<img width="1370" height="845" alt="image" src="https://github.com/user-attachments/assets/ea71e171-80b4-4dd2-b516-906741cc8080" />
 
-<img width="700" alt="Home in Russian" src="screenshots/home-ru.png" />
+<img width="1327" height="848" alt="image" src="https://github.com/user-attachments/assets/207ea18e-1dca-4662-af9e-28b087f57eb6" />
 
 ## 7. Unit Tests
 
