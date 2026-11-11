@@ -177,7 +177,7 @@ The diagram must include a legend for actors, files, folders, layers, databases,
 ## 5. Usability
 
 **Usability Architect:** Isabella Cadavid Posada  
-**GitHub Project:** (https://github.com/users/IsabellaCada2506/projects/1)  
+**GitHub Project:** https://github.com/users/IsabellaCada2506/projects/1  
 **User stories:** US-19, US-20, US-21, and US-22.
 
 ### Scope and Implementation
