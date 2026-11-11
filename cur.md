@@ -177,7 +177,7 @@ The diagram must include a legend for actors, files, folders, layers, databases,
 ## 5. Usability
 
 **Usability Architect:** Isabella Cadavid Posada  
-**GitHub Project:** [PENDING PROJECT BOARD URL]  
+**GitHub Project:** https://github.com/users/IsabellaCada2506/projects/1  
 **User stories:** US-19, US-20, US-21, and US-22.
 
 ### Scope and Implementation
@@ -278,7 +278,7 @@ Verify the default language, all five selections, persistence after navigation, 
 
 **Final deployed language verification:** Pending.
 
-<img width="677" height="507" alt="image" src="https://github.com/user-attachments/assets/6f9032f2-cd1e-4f1c-a55e-f0f624c35498" />
+<img width="1337" height="842" alt="image" src="https://github.com/user-attachments/assets/b6fa3a0c-23d8-46bb-85fa-91aac64eb110" />
 
 <img width="1328" height="834" alt="image" src="https://github.com/user-attachments/assets/5ba70ada-f975-44e6-a606-7f4518fdc1dc" />
 
@@ -320,7 +320,7 @@ php artisan test --filter=ReservationCostTest
 
 The files' presence does not establish a successful execution. These tests do not confirm real external API consumption or GCP operation.
 
-<img width="700" alt="Unit test results" src="screenshots/unit-tests.png" />
+<img width="722" height="607" alt="image" src="https://github.com/user-attachments/assets/1bd22551-e1c2-4d93-9f7f-1ab70fa47ef5" />
 
 ## 8. Own Web Service (JSON)
 
@@ -410,7 +410,7 @@ Unexpected errors use Laravel exception handling; the reviewed controller does n
 
 Publish and test the public endpoint, verify public `detail_url` values, document the final URL / fields / sample in README, and record the architect's confirmation that the following team can consume it.
 
-<img width="700" alt="Public vehicle JSON" src="screenshots/api-cars.png" />
+<img width="943" height="235" alt="image" src="https://github.com/user-attachments/assets/f15c1aed-b278-4041-8509-181507817d4b" />
 
 ## 9. Consumption of the Preceding Team's Service
 
@@ -452,7 +452,7 @@ Connection timeout is 3 seconds; total timeout is 8 seconds.
 
 **Pending:** Obtain the provider URL and JSON contract, configure the environment, and confirm real consumption locally and from GCP.
 
-<img width="700" alt="Partner service view" src="screenshots/partners.png" />
+<img width="1340" height="852" alt="image" src="https://github.com/user-attachments/assets/6e39e231-9d6c-4606-b702-5b1f616b475e" />
 
 ## 10. Third-Party Service Consumption
 
@@ -501,7 +501,7 @@ The interface also opens `https://www.google.com/maps/dir/?api=1` with origin, d
 
 **Pending verification:** Complete origin addresses, geolocation permission / denial, correct branch destinations, comparison with intended locations, translated messages, and successful real requests from GCP. Addresses must include their city to reduce ambiguous geocoding.
 
-<img width="700" alt="Pickup route" src="screenshots/pickup-route.png" />
+<img width="742" height="591" alt="image" src="https://github.com/user-attachments/assets/608e6478-3da3-454b-9354-ec3be1e24236" />
 
 ## 11. Dependency Inversion
 
@@ -537,7 +537,7 @@ PDF generation uses DomPDF locally. The Excel implementation generates an `.xlsx
 
 **Pending verification:** Execute both exports and confirm the downloaded files open correctly and respect the report filters.
 
-<img width="700" alt="Administrator reservations" src="screenshots/admin-reservations.png" />
+<img width="1222" height="856" alt="image" src="https://github.com/user-attachments/assets/e21f58ea-0031-45b6-82cb-02f60a994a05" />
 
 ## 12. Docker Deployment on GCP and Continuous Deployment
 
@@ -641,7 +641,7 @@ The final setup must confirm persistent uploads / storage, database connectivity
 |---|---|
 | Repository | [Safety Rental](https://github.com/IsabellaCada2506/safety-rental) |
 | GitHub Wiki | [Safety Rental Wiki](https://github.com/IsabellaCada2506/safety-rental/wiki) |
-| GitHub Project | [PENDING PROJECT BOARD URL] |
+| GitHub Project | https://github.com/users/IsabellaCada2506/projects/1 |
 | GCP application | [PENDING PUBLIC APPLICATION URL] |
 | Docker Hub target | `iocampos1/safetyrental` — publication / accessibility pending confirmation |
 | Class diagram | [PENDING FINAL LINK] |
