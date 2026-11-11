@@ -225,7 +225,7 @@ Usability findings must be tracked in GitHub with an owner, correction, verifica
 
 **Issue / PR references and final GCP verification:** Pending.
 
-<img width="700" alt="Registration form" src="<img width="685" height="626" alt="image" src="https://github.com/user-attachments/assets/da276705-aadf-4773-acdd-243175a0f206" />" />
+"<img width="685" height="626" alt="image" src="https://github.com/user-attachments/assets/da276705-aadf-4773-acdd-243175a0f206" />
 
 <img width="700" alt="Registration form after a validation error" src="screenshots/register-validation.png" />
 
